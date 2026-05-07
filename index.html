@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Red Bull Racing F1 API</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Source+Sans+3:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-crest">RB</span>
+          <div>
+            <p>Red Bull Racing</p>
+            <small>F1 API Showcase</small>
+          </div>
+        </div>
+        <nav>
+          <a href="#hero">Início</a>
+          <a href="#dados">Dados</a>
+          <a href="#galeria">Galeria</a>
+        </nav>
+      </header>
+
+      <main>
+        <section id="hero" class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Velocidade, ousadia e inovação</p>
+            <h1>Red Bull Racing F1</h1>
+            <p>
+              Um site estilo API com inspiração na equipe de Fórmula 1 mais
+              dominante das últimas temporadas. Explore pilotos, carros e
+              resultados em uma interface moderna e cheia de fotos.
+            </p>
+            <div class="hero-actions">
+              <a href="#dados" class="btn btn-primary">Ver dados</a>
+              <a href="#galeria" class="btn btn-secondary">Ver fotos</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img
+              src="https://images.unsplash.com/photo-1558980664-10c337c7256f?auto=format&fit=crop&w=1200&q=80"
+              alt="Red Bull Racing car"
+            />
+          </div>
+        </section>
+
+        <section id="dados" class="section section-api">
+          <div class="section-header">
+            <span>API</span>
+            <h2>Dados oficiais da Red Bull F1</h2>
+            <p>
+              Simulação de endpoints com informações de pilotos, carros, resultados
+              e estatísticas de corrida.
+            </p>
+          </div>
+
+          <div class="api-actions">
+            <button data-endpoint="pilotos" class="api-btn active">Pilotos</button>
+            <button data-endpoint="carros" class="api-btn">Carros</button>
+            <button data-endpoint="resultados" class="api-btn">Resultados</button>
+          </div>
+
+          <div id="api-content" class="api-content"></div>
+
+          <div class="code-panel">
+            <pre><code id="api-json">Carregando dados...</code></pre>
+          </div>
+        </section>
+
+        <section id="galeria" class="section section-gallery">
+          <div class="section-header">
+            <span>Galeria</span>
+            <h2>Fotos e momentos épicos</h2>
+            <p>Visualize os carros, o grid e as vibrações de velocidade da equipe.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1556934036-94c2ab64cb12?auto=format&fit=crop&w=900&q=80" alt="Piloto Red Bull" />
+              <figcaption>Max Verstappen no cockpit</figcaption>
+            </figure>
+            <figure>
+              <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6?auto=format&fit=crop&w=900&q=80" alt="Carro Red Bull" />
+              <figcaption>RB19 cortando a pista</figcaption>
+            </figure>
+            <figure>
+              <img src="https://images.unsplash.com/photo-1547296204-cd854651de95?auto=format&fit=crop&w=900&q=80" alt="Teto de comissário técnico" />
+              <figcaption>Detalhes do design aero</figcaption>
+            </figure>
+            <figure>
+              <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80" alt="Pódio" />
+              <figcaption>Vitória no pódio</figcaption>
+            </figure>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>&copy; 2026 Red Bull Racing F1 · Projeto de demonstração</p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

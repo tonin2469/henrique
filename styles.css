@@ -1,0 +1,329 @@
+:root {
+  color-scheme: dark;
+  --bg: #070b13;
+  --surface: rgba(11, 17, 32, 0.92);
+  --surface-strong: rgba(18, 24, 42, 0.98);
+  --text: #f7f7fb;
+  --muted: #99a4c7;
+  --accent: #ffb21a;
+  --accent-soft: rgba(255, 178, 26, 0.16);
+  --border: rgba(255, 178, 26, 0.18);
+  --shadow: 0 30px 80px rgba(0, 0, 0, 0.28);
+  --radius: 28px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: 'Source Sans 3', system-ui, sans-serif;
+  background: radial-gradient(circle at top left, rgba(255, 178, 26, 0.16), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(0, 121, 255, 0.12), transparent 22%),
+    linear-gradient(180deg, #05070f 0%, #0e1221 100%);
+  color: var(--text);
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.page-shell {
+  width: min(1200px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 1.5rem 0 3rem;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(8, 11, 23, 0.78);
+  border-radius: 24px;
+  backdrop-filter: blur(18px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.brand-crest {
+  width: 53px;
+  height: 53px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #ff9d1b, #ffa931);
+  color: #08111f;
+  border-radius: 16px;
+  font-weight: 700;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.topbar nav {
+  display: flex;
+  gap: 1.4rem;
+  flex-wrap: wrap;
+}
+
+.topbar a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.topbar a:hover {
+  color: var(--text);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2rem;
+  align-items: center;
+  margin: 2.5rem 0 2rem;
+}
+
+.hero-copy {
+  max-width: 620px;
+}
+
+.eyebrow {
+  margin: 0 0 1rem;
+  color: var(--accent);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(3rem, 5vw, 5rem);
+  line-height: 0.96;
+  letter-spacing: -0.08em;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: var(--muted);
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.8rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem 1.6rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #ffd45d, #ff8f1c);
+  color: #08111f;
+}
+
+.btn-secondary {
+  border-color: rgba(255, 255, 255, 0.18);
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.hero-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 36px;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero-image img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.section {
+  margin: 3rem 0;
+  padding: 2rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.17);
+}
+
+.section-header span {
+  display: inline-flex;
+  margin-bottom: 0.8rem;
+  color: var(--accent);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.8rem;
+}
+
+.section-header h2 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  line-height: 1.05;
+}
+
+.section-header p {
+  margin: 0;
+  max-width: 720px;
+  color: var(--muted);
+}
+
+.api-actions {
+  display: flex;
+  gap: 0.9rem;
+  margin: 1.7rem 0 2rem;
+  flex-wrap: wrap;
+}
+
+.api-btn {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  padding: 0.95rem 1.3rem;
+  border-radius: 18px;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.api-btn:hover,
+.api-btn.active {
+  background: rgba(255, 178, 26, 0.16);
+  border-color: rgba(255, 178, 26, 0.45);
+  color: #fff;
+}
+
+.api-content {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.card {
+  padding: 1.4rem;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+.card h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1.2rem;
+}
+
+.card p,
+.card li {
+  margin: 0.35rem 0;
+  color: var(--muted);
+}
+
+.card ul {
+  padding-left: 1.15rem;
+}
+
+.code-panel {
+  margin-top: 1.8rem;
+  padding: 1.5rem;
+  border-radius: 24px;
+  background: rgba(2, 8, 20, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  overflow-x: auto;
+}
+
+pre {
+  margin: 0;
+  font-family: 'Source Code Pro', monospace, monospace;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #e4e8ff;
+}
+
+.section-gallery .gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.6rem;
+}
+
+.section-gallery figure {
+  margin: 0;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.section-gallery img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.section-gallery figcaption {
+  padding: 1rem;
+  background: rgba(2, 8, 20, 0.85);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.footer {
+  margin-top: 2rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 680px) {
+  .page-shell {
+    width: min(100%, calc(100% - 1.5rem));
+  }
+
+  .section-gallery {
+    padding: 1.4rem;
+  }
+
+  .section-gallery .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
